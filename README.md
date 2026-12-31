@@ -14,6 +14,7 @@
 ## Highlights
 
 - **Looks.** Eight dark themes with moving skies, real glass and blur, an AMOLED black mode, and your own picture as the background.
+- **Split view.** Two pages side by side in one window. Pick a tab, a favorite or a link, and drag the divider to the width you like.
 - **Quiet web.** Ads and trackers are blocked from the first start, using EasyList, EasyPrivacy and ABPindo.
 - **Light on memory.** Tabs you leave alone go to sleep and are then released. You choose how strict that is, and can set a memory limit.
 - **Tabs your way.** In a side panel or along the top, with groups, pinning, search and volume per site.
@@ -27,6 +28,8 @@
 | ![Ocean theme](docs/theme-ocean.png) | ![Nebula theme](docs/theme-nebula.png) |
 | **AMOLED black** | **Appearance settings** |
 | ![AMOLED black mode](docs/amoled.png) | ![Appearance settings](docs/appearance.png) |
+
+![Split view: two pages side by side](docs/split-view.png)
 
 ## Install
 
@@ -55,7 +58,7 @@ Checked in December 2026 for the Windows desktop versions with their default set
 | Blocks most ads without an extension | ✅ | ❌ | ❌ | ✅ | ❌ |
 | Blocks known trackers by default | ✅ | ❌ | ✅ | ✅ | ✅ |
 | Vertical tabs | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Two pages side by side | ❌ | ✅ | ✅ | ✅ | ✅ |
+| Two pages side by side | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Puts unused tabs to sleep | ✅ | ✅ | ✅ | ✅ | When memory is low |
 | Page translation | Google Translate | ✅ | ✅ | ✅ | ✅ On your device |
 | VPN or similar | Free, through Tor (slower) | ❌ | Free, 5 GB a month¹ | Paid; free Tor windows | Free, 50 GB a month² |

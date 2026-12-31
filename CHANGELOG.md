@@ -1,5 +1,18 @@
 # Changelog
 
+## 2.2.0 (2026-12-31)
+
+### New
+- Split view: two pages side by side in one window, with a divider you can drag
+- Open beside: right-click a link to open it next to the current page
+
+### Improved
+- Split views are kept when Gerhana is opened again
+
+### Fixed
+- Darkened pages are no longer far too dim while warm colors are on
+- Black logos no longer disappear on darkened pages
+
 ## 2.1.0 (2026-12-31)
 
 ### New
