@@ -1,5 +1,18 @@
 # Changelog
 
+## 2.4.0 (2027-01-01)
+
+### New
+- Saved groups: save a tab group, close it, and open it again any time with its name and color
+- Save all open tabs as one group
+- Open saved groups with Ctrl+Shift+Y, from the menu, or from a button in the top bar
+
+### Improved
+- Tabs of a reopened group wait asleep until you pick them, which keeps memory use low
+
+### Fixed
+- A second click on the VPN, theme or QR code button now closes its card
+
 ## 2.3.1 (2027-01-01)
 
 ### New

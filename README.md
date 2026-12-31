@@ -18,7 +18,7 @@
 - **Split view.** Two pages side by side in one window. Pick a tab, a favorite or a link, and drag the divider to the width you like.
 - **Quiet web.** Ads and trackers are blocked from the first start, using EasyList, EasyPrivacy and ABPindo.
 - **Light on memory.** Tabs you leave alone go to sleep and are then released. You choose how strict that is, and can set a memory limit.
-- **Tabs your way.** In a side panel or along the top, with groups, pinning, search and volume per site.
+- **Tabs your way.** In a side panel or along the top, with groups you can save for later, pinning, search and volume per site.
 - **Privacy tools.** Private tabs, encrypted DNS, and a VPN switch that sends pages in Gerhana through the Tor network.
 - **Everyday tools.** Profiles with photos, extensions, PDF viewer, reading mode, page translation, dark mode for websites, screenshots, QR codes and desktop shortcuts for sites.
 - **Streaming first.** While a video or music plays, downloads and other tabs in Gerhana step back.
