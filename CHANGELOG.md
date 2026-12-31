@@ -1,5 +1,16 @@
 # Changelog
 
+## 2.3.0 (2027-01-01)
+
+### Improved
+- Animations follow the full speed of your screen: 60, 120, 144 Hz or more
+- The menu, the theme card and the Google apps grid glide smoothly under the pointer and take far less work
+- AMOLED redesigned: clean pure black, softly lit hills, and photos that melt into the black
+- The light under the pointer is softer and fades gently, without visible edges
+
+### Fixed
+- A second copy of Gerhana on the same computer no longer takes over opening links
+
 ## 2.2.0 (2026-12-31)
 
 ### New

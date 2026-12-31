@@ -13,7 +13,8 @@
 
 ## Highlights
 
-- **Looks.** Eight dark themes with moving skies, real glass and blur, an AMOLED black mode, and your own picture as the background.
+- **Looks.** Eight dark themes with moving skies, real glass and blur, a true-black AMOLED mode, and your own picture as the background.
+- **Smooth.** Menus, cards and hover effects are drawn at the full refresh rate of your screen, 144 Hz and beyond.
 - **Split view.** Two pages side by side in one window. Pick a tab, a favorite or a link, and drag the divider to the width you like.
 - **Quiet web.** Ads and trackers are blocked from the first start, using EasyList, EasyPrivacy and ABPindo.
 - **Light on memory.** Tabs you leave alone go to sleep and are then released. You choose how strict that is, and can set a memory limit.
