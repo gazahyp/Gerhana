@@ -1,5 +1,17 @@
 # Changelog
 
+## 2.3.1 (2027-01-01)
+
+### New
+- Ctrl+Shift+F also opens full screen, for laptops where F11 needs the Fn key
+
+### Improved
+- After a full-screen video ends, the window stays full screen if it already was
+
+### Fixed
+- Holding F11 a little longer no longer undoes full screen right away
+- Esc now leaves full screen on web pages too
+
 ## 2.3.0 (2027-01-01)
 
 ### Improved
