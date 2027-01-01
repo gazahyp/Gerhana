@@ -1,5 +1,22 @@
 # Changelog
 
+## 2.5.0 (2027-01-01)
+
+### New
+- A Shortcuts page in settings: choose your own keys for 48 commands, remove them, or put the originals back
+- A profile photo panel: move, zoom and pick a color before you save
+- Choose the language for voice search, Indonesian included
+
+### Improved
+- Scrolling pages and entering full screen feel smoother
+- The page engine shows up as Gerhana, with its icon, in Task Manager
+- Site icons blend into the glass, without a black box behind them
+- Tiles on the new tab use glass in eclipse style
+
+### Fixed
+- The microphone in the search box now really listens
+- Translating a page no longer breaks its layout
+
 ## 2.4.0 (2027-01-01)
 
 ### New

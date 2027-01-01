@@ -22,6 +22,7 @@
 - **Privacy tools.** Private tabs, encrypted DNS, and a VPN switch that sends pages in Gerhana through the Tor network.
 - **Everyday tools.** Profiles with photos, extensions, PDF viewer, reading mode, page translation, dark mode for websites, screenshots, QR codes and desktop shortcuts for sites.
 - **Streaming first.** While a video or music plays, downloads and other tabs in Gerhana step back.
+- **Your keys.** Change the keyboard shortcuts of 48 commands on one page.
 - **Six languages.** English, Indonesian, Malay, Spanish, Japanese and Chinese.
 
 | Ocean | Nebula |
@@ -78,11 +79,12 @@ Sources: [Chrome vertical tabs](https://blog.google/products-and-platforms/produ
 - **Ad blocking is never complete.** Sites change all the time, and some ads get through.
 - **The VPN covers pages in Gerhana only**, not other programs. It uses Tor, so it is slower and some sites ask for extra checks. For strong anonymity, use [Tor Browser](https://www.torproject.org/).
 - **Translation uses Google Translate**, so Google receives the page you translate.
-- **Windows Task Manager** lists the page engine as "Microsoft Edge WebView2" under Gerhana. That name belongs to Microsoft's signed program and stays as it is.
+- **Task Manager** shows the page engine as "Gerhana". On first start, Gerhana makes its own copy of the small WebView2 starter program on your computer and gives it its name and icon. The copy no longer carries Microsoft's signature; the engine itself is unchanged and keeps getting Microsoft's updates. To use the original, turn this off under Settings > System.
+- **Voice search uses Google's search page**, so Google receives what you say.
 
 ## Privacy
 
-Gerhana has no account, no telemetry and no ads of its own. History, favorites, settings and profiles stay on your computer. Gerhana itself contacts GitHub to look for updates. Other connections come from what you use: the sites you open, your search engine, the DNS provider you pick, Tor, translation and extension stores. The WebView2 engine is Microsoft's and follows Microsoft's own rules.
+Gerhana has no account, no telemetry and no ads of its own. History, favorites, settings and profiles stay on your computer. Gerhana itself contacts GitHub to look for updates. Other connections come from what you use: the sites you open, your search engine, the DNS provider you pick, Tor, voice search, translation and extension stores. The WebView2 engine is Microsoft's and follows Microsoft's own rules.
 
 ## Credits
 
