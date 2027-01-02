@@ -1,5 +1,17 @@
 # Changelog
 
+## 2.7.0 (2027-01-02)
+
+### New
+- Choose the quality before you download: automatic or any size up to 4K
+- Right-click a video thumbnail on TikTok, YouTube and other sites to download it straight away
+
+### Improved
+- Update news now comes in eclipse style, follows your theme and shows what is new
+
+### Fixed
+- The download button now recognizes the video playing in the TikTok feed
+
 ## 2.6.0 (2027-01-02)
 
 ### New

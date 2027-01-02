@@ -21,7 +21,7 @@
 - **Tabs your way.** In a side panel or along the top, with groups you can save for later, pinning, search and volume per site.
 - **Privacy tools.** Private tabs, encrypted DNS, and a VPN switch that sends pages in Gerhana through the Tor network.
 - **Everyday tools.** Profiles with photos, extensions, PDF viewer, reading mode, page translation, dark mode for websites, screenshots, QR codes and desktop shortcuts for sites.
-- **Save videos, photos and music.** One button in the address bar on YouTube, TikTok, Instagram and many other sites. Protected streams such as Netflix or Spotify cannot be saved.
+- **Save videos, photos and music.** One button in the address bar on YouTube, TikTok, Instagram and many other sites, or a right-click on a thumbnail. Pick automatic quality, a size up to 4K, or just the music as an MP3. Protected streams such as Netflix or Spotify cannot be saved.
 - **Streaming first.** While a video or music plays, downloads and other tabs in Gerhana step back.
 - **Your keys.** Change the keyboard shortcuts of 49 commands on one page.
 - **Six languages.** English, Indonesian, Malay, Spanish, Japanese and Chinese.
