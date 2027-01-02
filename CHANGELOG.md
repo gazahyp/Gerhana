@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.7.4 (2027-01-02)
+
+### New
+- Shortcuts on the new tab are now your own list, separate from favorites: press + and type any address
+- Swipe the shortcuts sideways for more pages, with little eclipse dots below them
+- Press, hold and drag a shortcut to change the order; right-click to edit or remove it
+
 ## 2.7.3 (2027-01-02)
 
 ### Improved
