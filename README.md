@@ -21,8 +21,9 @@
 - **Tabs your way.** In a side panel or along the top, with groups you can save for later, pinning, search and volume per site.
 - **Privacy tools.** Private tabs, encrypted DNS, and a VPN switch that sends pages in Gerhana through the Tor network.
 - **Everyday tools.** Profiles with photos, extensions, PDF viewer, reading mode, page translation, dark mode for websites, screenshots, QR codes and desktop shortcuts for sites.
+- **Save videos, photos and music.** One button in the address bar on YouTube, TikTok, Instagram and many other sites. Protected streams such as Netflix or Spotify cannot be saved.
 - **Streaming first.** While a video or music plays, downloads and other tabs in Gerhana step back.
-- **Your keys.** Change the keyboard shortcuts of 48 commands on one page.
+- **Your keys.** Change the keyboard shortcuts of 49 commands on one page.
 - **Six languages.** English, Indonesian, Malay, Spanish, Japanese and Chinese.
 
 | Ocean | Nebula |
@@ -80,16 +81,18 @@ Sources: [Chrome vertical tabs](https://blog.google/products-and-platforms/produ
 - **The VPN covers pages in Gerhana only**, not other programs. It uses Tor, so it is slower and some sites ask for extra checks. For strong anonymity, use [Tor Browser](https://www.torproject.org/).
 - **Translation uses Google Translate**, so Google receives the page you translate.
 - **Task Manager** shows the page engine as "Gerhana". On first start, Gerhana makes its own copy of the small WebView2 starter program on your computer and gives it its name and icon. The copy no longer carries Microsoft's signature; the engine itself is unchanged and keeps getting Microsoft's updates. To use the original, turn this off under Settings > System.
+- **The video downloader uses [yt-dlp](https://github.com/yt-dlp/yt-dlp).** Gerhana asks first, then fetches it from its official GitHub page, checks it, and keeps it up to date. For sites where you are signed in, it reads that site's cookies on your computer for the one download. Save only what you are allowed to save, and mind the rules of each site.
 - **Voice search uses Google's search page**, so Google receives what you say.
 
 ## Privacy
 
-Gerhana has no account, no telemetry and no ads of its own. History, favorites, settings and profiles stay on your computer. Gerhana itself contacts GitHub to look for updates. Other connections come from what you use: the sites you open, your search engine, the DNS provider you pick, Tor, voice search, translation and extension stores. The WebView2 engine is Microsoft's and follows Microsoft's own rules.
+Gerhana has no account, no telemetry and no ads of its own. History, favorites, settings and profiles stay on your computer. Gerhana itself contacts GitHub to look for updates, and for yt-dlp if you set up the video downloader. Other connections come from what you use: the sites you open, your search engine, the DNS provider you pick, Tor, voice search, translation and extension stores. The WebView2 engine is Microsoft's and follows Microsoft's own rules.
 
 ## Credits
 
 - Filter lists: [EasyList and EasyPrivacy](https://easylist.to/) and [ABPindo](https://github.com/ABPindo/indonesianadblockrules). The copies used are in [`filters`](filters), under their own licenses.
 - Clock figures: [Inter](https://rsms.me/inter/), [SIL Open Font License](licenses/Inter-OFL.txt).
+- Video downloads: [yt-dlp](https://github.com/yt-dlp/yt-dlp), downloaded separately when you ask for it.
 - Page engine: Microsoft Edge WebView2.
 
 Product names and logos belong to their owners. Gerhana is not connected to Google, Microsoft, Brave, Mozilla or the Tor Project.

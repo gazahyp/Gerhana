@@ -1,5 +1,16 @@
 # Changelog
 
+## 2.6.0 (2027-01-02)
+
+### New
+- A download button in the address bar: save videos from YouTube, TikTok, Instagram, Facebook, X and many other sites
+- Save all photos of a post at once, or take just the music as an MP3 with its cover
+- Pick the background effect yourself, such as snow, rain or stars, also on top of your own photo
+
+### Improved
+- TikTok, Instagram and other heavy sites load and scroll more smoothly
+- The download list shows its own icon for videos, music and pictures
+
 ## 2.5.0 (2027-01-01)
 
 ### New
