@@ -1,5 +1,14 @@
 # Changelog
 
+## 2.7.1 (2027-01-02)
+
+### Improved
+- Downloads work on more sites, including videos embedded from another player
+- A failed download now says why and starts again with one click
+
+### Fixed
+- TikTok videos could fail to download, for example while you were signed in
+
 ## 2.7.0 (2027-01-02)
 
 ### New
