@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.7.2 (2027-01-02)
+
+### Improved
+- When a site refuses or is in trouble, Gerhana explains why on its own page, in your theme
+
 ## 2.7.1 (2027-01-02)
 
 ### Improved
