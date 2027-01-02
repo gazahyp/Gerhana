@@ -13,7 +13,7 @@
 
 ## Highlights
 
-- **Looks.** Eight dark themes with moving skies, real glass and blur, a true-black AMOLED mode, and your own picture as the background.
+- **Looks.** Eight dark themes with moving skies, real glass and blur, an AMOLED mode that turns dark-gray websites true black, and your own picture as the background.
 - **Smooth.** Menus, cards and hover effects are drawn at the full refresh rate of your screen, 144 Hz and beyond.
 - **Split view.** Two pages side by side in one window. Pick a tab, a favorite or a link, and drag the divider to the width you like.
 - **Quiet web.** Ads and trackers are blocked from the first start, using EasyList, EasyPrivacy and ABPindo.
@@ -29,7 +29,7 @@
 | Ocean | Nebula |
 |---|---|
 | ![Ocean theme](docs/theme-ocean.png) | ![Nebula theme](docs/theme-nebula.png) |
-| **AMOLED black** | **Appearance settings** |
+| **True-black window** | **Appearance settings** |
 | ![AMOLED black mode](docs/amoled.png) | ![Appearance settings](docs/appearance.png) |
 
 ![Split view: two pages side by side](docs/split-view.png)

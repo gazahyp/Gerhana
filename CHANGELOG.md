@@ -1,5 +1,15 @@
 # Changelog
 
+## 2.7.3 (2027-01-02)
+
+### Improved
+- AMOLED black now works on websites: dark gray on TikTok, YouTube and other sites turns true black
+- True black for the Gerhana window has its own switch, so your background stays as it is
+
+### Fixed
+- The web engine's own error page could flash by when you pressed Try again
+- A plain site that you keep light could show up on dark paper
+
 ## 2.7.2 (2027-01-02)
 
 ### Improved
